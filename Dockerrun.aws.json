@@ -1,0 +1,6 @@
+{
+    "version": 1,
+    "ports": [
+      { "containerPort": 8501 }
+    ]
+  }
